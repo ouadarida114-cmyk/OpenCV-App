@@ -7,7 +7,7 @@
 android.skip_update = True
 
 # (str) Title of your application
-title = Pool Practice Assistant
+title = Reda WXW
 
 # (str) Package name
 package.name = poolassistant
