@@ -110,10 +110,10 @@ fullscreen = 0
 #android.features = android.hardware.usb.host
 
 # (int) Target Android API, should be as high as possible.
-android.api = 34
 
 # (int) Minimum API your APK / AAB will support.
 android.minapi = 24
+android.api = 34
 
 # (int) Android SDK version to use
 #android.sdk = 20
@@ -121,6 +121,7 @@ android.minapi = 24
 # (str) Android NDK version to use
 android.ndk = 25b
 
+p4a.branch = develop
 # (int) Android NDK API to use. This is the minimum API your app will support, it should usually match android.minapi.
 #android.ndk_api = 21
 
@@ -403,6 +404,7 @@ ios.codesign.allowed = false
 #ios.codesign.development_team.release = <hexstring>
 
 # (str) Justification text to be provided for being able to select media
+
 #ios.media_usage_description = "<APP> needs to access your media in order to <Do X and Y and Z> "
 
 # (str) Justification text to be provided for being able to use local network
