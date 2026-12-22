@@ -121,7 +121,7 @@ android.api = 34
 # (str) Android NDK version to use
 android.ndk = 25b
 
-p4a.branch = develop
+p4a.branch = v2024.01.21
 # (int) Android NDK API to use. This is the minimum API your app will support, it should usually match android.minapi.
 #android.ndk_api = 21
 
